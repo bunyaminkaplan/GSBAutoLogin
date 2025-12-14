@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# PyInstaller
+*.spec
+build/
+dist/
+
+# Mac OS
+.DS_Store
+
+# VS Code
+.vscode/
+
+# Project Specific (Debug Files)
+debug_*.html
+*.log
+
+# Virtual Environment
+venv/
+env/
+.env
+
+# Keyring (Local storage logic if any temp files)
+# (Keyring uses system keychain so usually no local files, but good to be safe)
