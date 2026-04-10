@@ -2,6 +2,7 @@
 __pycache__/
 *.py[cod]
 *$py.class
+*.pyc
 
 # PyInstaller
 *.spec
@@ -11,17 +12,31 @@ dist/
 # Mac OS
 .DS_Store
 
-# VS Code
+# IDE
 .vscode/
+.idea/
 
 # Project Specific (Debug Files)
 debug_*.html
 *.log
+*.bak
 
 # Virtual Environment
 venv/
 env/
 .env
+.env.*
 
-# Keyring (Local storage logic if any temp files)
-# (Keyring uses system keychain so usually no local files, but good to be safe)
+# Security - Certificates & Keys
+*.pem
+*.key
+*.p12
+*.pfx
+*.crt
+
+# Security - Secrets
+secrets/
+*.secret
+
+# User Data (stored in home dir but good practice)
+.gsb_wifi_users.json
